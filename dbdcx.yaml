@@ -17,6 +17,7 @@ functions:
       - name: purpose
         type: varchar
         optional: true
+        description: "What parks there: CAR, BIKE, MOTORCYCLE or ITEM. Without it, all."
 
   - name: mobidata_charge_points
     kind: table
