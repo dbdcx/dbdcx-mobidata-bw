@@ -3,7 +3,7 @@ title: "MobiData BW: Parking and Charging"
 description: >
   Parking sites with their free places, mostly in Baden-Württemberg, and charge points for cars in Germany, from
   MobiData BW.
-version: 0.0.2
+version: 0.0.3
 logo:
   light_theme: logo/light.svg
   dark_theme: logo/dark.svg
