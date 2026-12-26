@@ -1,0 +1,71 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.522998,
+     51.608953
+    ]
+   },
+   "properties": {
+    "id": 72555,
+    "source": "bnetza_api",
+    "name": null,
+    "operator_name": "Stadtwerke Lünen Infrastrukturbau GmbH",
+    "address": "Viktoriastr. 5",
+    "postal_code": "44532",
+    "city": "Lünen",
+    "state": "Nordrhein-Westfalen",
+    "official_region_code": "059780024024",
+    "max_electric_power": 11000,
+    "go_live_date": "2019-02-19Z",
+    "chargepoint_available_count": 0,
+    "chargepoint_charging_count": 0,
+    "chargepoint_unknown_count": 0,
+    "chargepoint_inoperative_count": 0,
+    "chargepoint_outoforder_count": 0,
+    "chargepoint_static_count": 2,
+    "chargepoint_reserved_count": 0,
+    "last_updated": "2026-12-21T18:39:56.032Z",
+    "status_last_updated": null,
+    "realtime_data_outdated": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.459233,
+     51.606021
+    ]
+   },
+   "properties": {
+    "id": 72557,
+    "source": "bnetza_api",
+    "name": null,
+    "operator_name": "Stadtwerke Lünen Infrastrukturbau GmbH",
+    "address": "Stellenbachstr. 49-51",
+    "postal_code": "44536",
+    "city": "Lünen",
+    "state": "Nordrhein-Westfalen",
+    "official_region_code": "059780024024",
+    "max_electric_power": 11000,
+    "go_live_date": "2021-02-28Z",
+    "chargepoint_available_count": 0,
+    "chargepoint_charging_count": 0,
+    "chargepoint_unknown_count": 0,
+    "chargepoint_inoperative_count": 0,
+    "chargepoint_outoforder_count": 0,
+    "chargepoint_static_count": 2,
+    "chargepoint_reserved_count": 0,
+    "last_updated": "2026-12-21T18:39:56.127Z",
+    "status_last_updated": null,
+    "realtime_data_outdated": null
+   }
+  }
+ ]
+}

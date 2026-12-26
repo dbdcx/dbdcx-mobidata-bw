@@ -1,0 +1,42 @@
+name: mobidata-bw
+title: "MobiData BW: Parking and Charging"
+description: >
+  Parking sites with their free places, mostly in Baden-Württemberg, and charge points for cars in Germany, from
+  MobiData BW.
+version: 0.0.1
+logo:
+  light_theme: logo/light.svg
+  dark_theme: logo/dark.svg
+  monochrome: logo/monochrome.svg
+
+functions:
+  - name: mobidata_parking_sites
+    kind: table
+    description: "Parking sites and their free places."
+    parameters:
+      - name: purpose
+        type: varchar
+        optional: true
+
+  - name: mobidata_charge_points
+    kind: table
+    description: "Charge points for cars and their state."
+    parameters: []
+
+examples:
+  - title: "Parking sites and their free places"
+    description: The first 10 rows.
+    function: mobidata_parking_sites
+    statements:
+      - |
+        SELECT *
+        FROM mobidata_parking_sites('CAR')
+        LIMIT 10
+  - title: "Charge points for cars and their state"
+    description: The first 10 rows.
+    function: mobidata_charge_points
+    statements:
+      - |
+        SELECT *
+        FROM mobidata_charge_points()
+        LIMIT 10

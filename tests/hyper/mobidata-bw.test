@@ -1,0 +1,10 @@
+# Hyper knows the columns of every function. No row is asked for, so no request is sent
+query N
+SELECT count(*) FROM (SELECT * FROM mobidata_parking_sites('CAR') LIMIT 0)
+----
+0
+
+query N
+SELECT count(*) FROM (SELECT * FROM mobidata_charge_points() LIMIT 0)
+----
+0
